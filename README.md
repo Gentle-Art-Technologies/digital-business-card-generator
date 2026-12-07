@@ -1,6 +1,6 @@
 # Digital business card generator
 
-Sanavida team digital business cards (sanavida.health)
+Sanavida team digital business cards (sanaviasalud.com)
 
 ## Development
 

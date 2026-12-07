@@ -29,7 +29,7 @@ The product turns Sanavida's trusted professional identity into an always-curren
 - The app stores draft card data locally in the browser; production authentication and backend persistence are not yet supplied.
 - Company name, company website, and the Sanavida nest mark are fixed brand data and are never profile-editable.
 - Profiles accept LinkedIn, Instagram, and Facebook usernames; WhatsApp accepts a full international phone number and generates the corresponding profile links.
-- A card can only be saved or shared with an `@sanavida.health` email address.
+- A card can only be saved or shared with an `@sanaviasalud.com` email address.
 - Person-specific names, testimonials, metrics, and company claims are demo content unless supplied by the user.
 
 ## Brand Commitments
