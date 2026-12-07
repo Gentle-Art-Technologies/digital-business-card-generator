@@ -252,7 +252,7 @@ Borders are thin and low-contrast. Upload targets use a dashed boundary, fields 
 - **Style:** Warm-paper fill, soft navy one-pixel border, 9px corners, 66px minimum height, and a left icon paired with an uppercase micro-label.
 - **Focus:** The border strengthens to deep navy and a translucent three-pixel navy halo appears around the field.
 - **Error / Disabled:** Required markers use validation red. Native validation must remain available; disabled styling must preserve readable contrast and must not resemble an editable field.
-- **Profile identity:** Email is required and must end in `@sanavida.health`. Social fields accept usernames rather than full URLs; WhatsApp is the exception and accepts a full international phone number with country code.
+- **Profile identity:** Email is required and must end in `@sanaviasalud.com`. Social fields accept usernames rather than full URLs; WhatsApp is the exception and accepts a full international phone number with country code.
 
 ### Navigation
 

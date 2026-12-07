@@ -1,7 +1,7 @@
 export const fixedCardBrand = {
   company: 'Sanavia Sócios de Salud',
-  website: 'sanavida.health',
-  websiteUrl: 'https://sanavida.health',
+  website: 'sanaviasalud.com',
+  websiteUrl: 'https://sanaviasalud.com',
 } as const;
 
 export type SocialPlatform = 'linkedin' | 'instagram' | 'facebook' | 'whatsapp';
@@ -13,7 +13,7 @@ const socialHosts: Record<Exclude<SocialPlatform, 'whatsapp'>, string> = {
 };
 
 export function isSanavidaEmail(value: string): boolean {
-  return /^[^\s@]+@sanavida\.health$/i.test(value.trim());
+  return /^[^\s@]+@sanaviasalud\.com$/i.test(value.trim());
 }
 
 export function normalizeSocialValue(platform: SocialPlatform, value: string): string {
@@ -63,7 +63,7 @@ export const cardDefaults = {
   title: 'Community Partnerships',
   company: fixedCardBrand.company,
   headline: 'Building healthier partnerships across communities.',
-  email: 'maya@sanavida.health',
+  email: 'maya@sanaviasalud.com',
   phone: '+1 (787) 555-0146',
   website: fixedCardBrand.website,
   location: 'San Juan, Puerto Rico',
